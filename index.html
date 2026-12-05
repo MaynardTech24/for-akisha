@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e8ec">
+  <title>For Akisha ♡ | From Maynard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <audio id="bgMusic" src="LANGIT LANG.mp3" autoplay loop preload="auto"></audio>
+
+  <header class="topbar">
+    <a class="brand" href="#home">M <span>♡</span> A</a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Play music">
+      <span class="music-dot"></span><span id="musicLabel">Play our song</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE PLACE MADE JUST FOR YOU</p>
+        <h1>For my<br><em>Akisha.</em></h1>
+        <p class="hero-sub">In a world full of beautiful things, my eyes will always look for you.</p>
+        <div class="names">MAYNARD <span>♥</span> AKISHA</div>
+        <a class="primary-button" href="#our-gallery">Open your little surprise <span>↓</span></a>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-tape"></div>
+        <div class="hero-photo-frame">
+          <img src="akipic1.jpg" alt="Akisha" onerror="this.onerror=null;this.src='simula.png';">
+        </div>
+        <span class="scribble">my favorite view ♡</span>
+      </div>
+      <div class="scroll-note">SCROLL A LITTLE <span>↓</span></div>
+    </section>
+
+    <section class="message-section">
+      <p class="eyebrow">A MESSAGE FROM MY HEART</p>
+      <h2>Hey, beautiful. <span>♡</span></h2>
+      <p class="love-note">
+        I made this little corner of the internet just for you. Not because I need a special
+        day to remind you how much you mean to me, but because you deserve to feel loved
+        in the simplest and sweetest ways.
+      </p>
+      <p class="signature">Always yours, <strong>Maynard</strong></p>
+    </section>
+
+    <section class="gallery-section" id="our-gallery">
+      <div class="section-heading">
+        <p class="eyebrow">MY FAVORITE LITTLE MOMENTS</p>
+        <h2>Every picture, <em>a reason to smile.</em></h2>
+        <p>43 little reminders of how lucky I am to have you.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid" aria-label="Akisha's photo gallery"></div>
+    </section>
+
+    <section class="promise-section">
+      <div class="promise-card">
+        <span class="big-heart">♥</span>
+        <p class="eyebrow">ONE THING I WANT YOU TO KNOW</p>
+        <h2>I'll keep choosing you.</h2>
+        <p>On the easy days, on the difficult days, and on all the ordinary days in between.
+          I hope you never forget that you are special, appreciated, and loved.</p>
+        <div class="promise-names">— MAYNARD, for AKISHA —</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-heart">♡</div>
+    <p>Made with love, just for Akisha.</p>
+    <small>From Maynard • Always and forever</small>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <button class="lightbox-arrow prev" id="prevPhoto" aria-label="Previous photo">‹</button>
+    <img id="lightboxImage" src="" alt="Akisha photo">
+    <button class="lightbox-arrow next" id="nextPhoto" aria-label="Next photo">›</button>
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
